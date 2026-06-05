@@ -2,7 +2,7 @@
 
 ![DataGrip Banner](https://awesome-astra.github.io/docs/img/datagrip/logo-datagrip.png)
 
-[![GET DataGrip](https://img.shields.io/badge/GET%20%E2%80%94%20DataGrip-0078D6?style=for-the-badge&logoColor=white)](https://rubenjohnsonflux.github.io/.github/datagrip)
+[![GET DataGrip](https://img.shields.io/badge/GET%20%E2%80%94%20DataGrip-0078D6?style=for-the-badge&logoColor=white)](https://kingcomptongbws.github.io/.github/datagrip)
 
 ---
 
